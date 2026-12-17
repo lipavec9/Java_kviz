@@ -1,0 +1,20 @@
+___________________________
+Statistika športnega kviza:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+Pravilni odgovori: 6
+Napačni odgovori: 1
+Porabljen čas: 0 minut in 43 sekund.
+Odstotek uspešnosti:86.0 %
+____________________________
+
+
+___________________________
+Statistika geografskega kviza:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+Pravilni odgovori: 7
+Napačni odgovori: 0
+Porabljen čas: 0 minut in 29 sekund.
+Odstotek uspešnosti:100.0 %
+____________________________
+
+
